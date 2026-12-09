@@ -1,0 +1,261 @@
+{
+  "stone_wall": {
+    "albedo": "textures/stone_wall_albedo.jpg",
+    "normal": "textures/stone_wall_normal.jpg",
+    "rough": "textures/stone_wall_rough.jpg",
+    "size": 2048,
+    "worldSize": 2,
+    "normalStrength": 3,
+    "roughness": [
+      0.72,
+      0.95
+    ],
+    "normalConvention": "OpenGL (+Y)",
+    "colorSpace": "albedo sRGB, others linear"
+  },
+  "planks": {
+    "albedo": "textures/planks_albedo.jpg",
+    "normal": "textures/planks_normal.jpg",
+    "rough": "textures/planks_rough.jpg",
+    "size": 2048,
+    "worldSize": 2,
+    "normalStrength": 2,
+    "roughness": [
+      0.62,
+      0.88
+    ],
+    "normalConvention": "OpenGL (+Y)",
+    "roughChannels": "R stone id, G roughness, B height; AO baked into albedo",
+    "colorSpace": "albedo sRGB, others linear"
+  },
+  "flagstone": {
+    "albedo": "textures/flagstone_albedo.jpg",
+    "normal": "textures/flagstone_normal.jpg",
+    "rough": "textures/flagstone_rough.jpg",
+    "size": 2048,
+    "worldSize": 2.5,
+    "normalStrength": 2.6,
+    "roughness": [
+      0.62,
+      0.92
+    ],
+    "normalConvention": "OpenGL (+Y)",
+    "roughChannels": "R stone id, G roughness, B height; AO baked into albedo",
+    "colorSpace": "albedo sRGB, others linear"
+  },
+  "beam": {
+    "albedo": "textures/beam_albedo.jpg",
+    "normal": "textures/beam_normal.jpg",
+    "rough": "textures/beam_rough.jpg",
+    "size": 1024,
+    "worldSize": 1.2,
+    "normalStrength": 2.4,
+    "roughness": [
+      0.65,
+      0.9
+    ],
+    "normalConvention": "OpenGL (+Y)",
+    "roughChannels": "R stone id, G roughness, B height; AO baked into albedo",
+    "colorSpace": "albedo sRGB, others linear"
+  },
+  "forge_brick": {
+    "albedo": "textures/forge_brick_albedo.jpg",
+    "normal": "textures/forge_brick_normal.jpg",
+    "rough": "textures/forge_brick_rough.jpg",
+    "size": 2048,
+    "worldSize": 1.6,
+    "normalStrength": 3,
+    "roughness": [
+      0.75,
+      0.97
+    ],
+    "normalConvention": "OpenGL (+Y)",
+    "roughChannels": "R stone id, G roughness, B height; AO baked into albedo",
+    "colorSpace": "albedo sRGB, others linear"
+  },
+  "leather": {
+    "albedo": "textures/leather_albedo.jpg",
+    "normal": "textures/leather_normal.jpg",
+    "rough": "textures/leather_rough.jpg",
+    "size": 1024,
+    "worldSize": 0.6,
+    "normalStrength": 1.8,
+    "roughness": [
+      0.45,
+      0.75
+    ],
+    "normalConvention": "OpenGL (+Y)",
+    "colorSpace": "albedo sRGB, others linear"
+  },
+  "iron": {
+    "albedo": "textures/iron_albedo.jpg",
+    "normal": "textures/iron_normal.jpg",
+    "rough": "textures/iron_rough.jpg",
+    "size": 1024,
+    "worldSize": 0.5,
+    "normalStrength": 2.2,
+    "roughness": [
+      0.3,
+      0.65
+    ],
+    "normalConvention": "OpenGL (+Y)",
+    "colorSpace": "albedo sRGB, others linear"
+  },
+  "parchment": {
+    "albedo": "textures/parchment_albedo.jpg",
+    "normal": "textures/parchment_normal.jpg",
+    "rough": "textures/parchment_rough.jpg",
+    "size": 1024,
+    "worldSize": 0.5,
+    "normalStrength": 0.6,
+    "roughness": [
+      0.8,
+      0.95
+    ],
+    "normalConvention": "OpenGL (+Y)",
+    "colorSpace": "albedo sRGB, others linear"
+  },
+  "snow": {
+    "albedo": "textures/snow_albedo.jpg",
+    "normal": "textures/snow_normal.jpg",
+    "rough": "textures/snow_rough.jpg",
+    "size": 2048,
+    "worldSize": 3,
+    "normalStrength": 1.4,
+    "roughness": [
+      0.55,
+      0.85
+    ],
+    "normalConvention": "OpenGL (+Y)",
+    "colorSpace": "albedo sRGB, others linear"
+  },
+  "workbench": {
+    "albedo": "textures/workbench_albedo.jpg",
+    "normal": "textures/workbench_normal.jpg",
+    "rough": "textures/workbench_rough.jpg",
+    "size": 2048,
+    "worldSize": 1.5,
+    "normalStrength": 1.8,
+    "roughness": [
+      0.55,
+      0.85
+    ],
+    "normalConvention": "OpenGL (+Y)",
+    "roughChannels": "R stone id, G roughness, B height; AO baked into albedo",
+    "colorSpace": "albedo sRGB, others linear"
+  },
+  "sandstone": {
+    "albedo": "textures/sandstone_albedo.jpg",
+    "normal": "textures/sandstone_normal.jpg",
+    "rough": "textures/sandstone_rough.jpg",
+    "size": 1024,
+    "worldSize": 0.8,
+    "normalStrength": 1.6,
+    "roughness": [
+      0.75,
+      0.97
+    ],
+    "normalConvention": "OpenGL (+Y)",
+    "colorSpace": "albedo sRGB, others linear"
+  },
+  "straw": {
+    "albedo": "textures/straw_albedo.jpg",
+    "normal": "textures/straw_normal.jpg",
+    "rough": "textures/straw_rough.jpg",
+    "size": 1024,
+    "worldSize": 0.6,
+    "normalStrength": 2.2,
+    "roughness": [
+      0.7,
+      0.95
+    ],
+    "normalConvention": "OpenGL (+Y)",
+    "colorSpace": "albedo sRGB, others linear"
+  },
+  "burlap": {
+    "albedo": "textures/burlap_albedo.jpg",
+    "normal": "textures/burlap_normal.jpg",
+    "rough": "textures/burlap_rough.jpg",
+    "size": 1024,
+    "worldSize": 0.4,
+    "normalStrength": 2,
+    "roughness": [
+      0.8,
+      0.98
+    ],
+    "normalConvention": "OpenGL (+Y)",
+    "colorSpace": "albedo sRGB, others linear"
+  },
+  "red_cloth": {
+    "albedo": "textures/red_cloth_albedo.jpg",
+    "normal": "textures/red_cloth_normal.jpg",
+    "rough": "textures/red_cloth_rough.jpg",
+    "size": 1024,
+    "worldSize": 0.5,
+    "normalStrength": 1,
+    "roughness": [
+      0.8,
+      0.98
+    ],
+    "normalConvention": "OpenGL (+Y)",
+    "colorSpace": "albedo sRGB, others linear"
+  },
+  "endgrain": {
+    "albedo": "textures/endgrain_albedo.jpg",
+    "normal": "textures/endgrain_normal.jpg",
+    "rough": "textures/endgrain_rough.jpg",
+    "size": 1024,
+    "worldSize": 0.7,
+    "normalStrength": 2,
+    "roughness": [
+      0.65,
+      0.92
+    ],
+    "normalConvention": "OpenGL (+Y)",
+    "colorSpace": "albedo sRGB, others linear"
+  },
+  "rope": {
+    "albedo": "textures/rope_albedo.jpg",
+    "normal": "textures/rope_normal.jpg",
+    "rough": "textures/rope_rough.jpg",
+    "size": 512,
+    "worldSize": 0.25,
+    "normalStrength": 2.4,
+    "roughness": [
+      0.7,
+      0.95
+    ],
+    "normalConvention": "OpenGL (+Y)",
+    "colorSpace": "albedo sRGB, others linear"
+  },
+  "cobble_floor": {
+    "albedo": "textures/cobble_floor_albedo.jpg",
+    "normal": "textures/cobble_floor_normal.jpg",
+    "rough": "textures/cobble_floor_rough.jpg",
+    "size": 2048,
+    "worldSize": 1.9,
+    "normalStrength": 3.2,
+    "roughness": [
+      0.7,
+      0.96
+    ],
+    "normalConvention": "OpenGL (+Y)",
+    "roughChannels": "R stone id, G roughness, B height; AO baked into albedo",
+    "colorSpace": "albedo sRGB, others linear"
+  },
+  "block_wall": {
+    "albedo": "textures/block_wall_albedo.jpg",
+    "normal": "textures/block_wall_normal.jpg",
+    "rough": "textures/block_wall_rough.jpg",
+    "size": 2048,
+    "worldSize": 2.2,
+    "normalStrength": 3.4,
+    "roughness": [
+      0.78,
+      0.97
+    ],
+    "normalConvention": "OpenGL (+Y)",
+    "roughChannels": "R stone id, G roughness, B height; AO baked into albedo",
+    "colorSpace": "albedo sRGB, others linear"
+  }
+}

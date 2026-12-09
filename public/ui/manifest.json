@@ -1,0 +1,265 @@
+{
+  "note": "Made by tools/ui-process.mjs from ChatGPT images in assets-src/gen. slice = 9-slice insets in px (CSS border-image-slice order: top right bottom left).",
+  "items": {
+    "door_village": {
+      "name": "door_village",
+      "file": "backdrops/door_village.jpg",
+      "width": 3072,
+      "height": 1729
+    },
+    "window_village": {
+      "name": "window_village",
+      "file": "backdrops/window_village.jpg",
+      "width": 3072,
+      "height": 1729
+    },
+    "sky_night": {
+      "name": "sky_night",
+      "file": "backdrops/sky_night.jpg",
+      "width": 3072,
+      "height": 1729
+    },
+    "panel_brass": {
+      "name": "panel_brass",
+      "file": "ui/panel_brass.png",
+      "width": 1024,
+      "height": 355,
+      "slice": {
+        "top": 64,
+        "right": 64,
+        "bottom": 64,
+        "left": 64
+      }
+    },
+    "icon_dagger": {
+      "name": "icon_dagger",
+      "file": "ui/icon_dagger.png",
+      "width": 256,
+      "height": 256
+    },
+    "icon_longsword": {
+      "name": "icon_longsword",
+      "file": "ui/icon_longsword.png",
+      "width": 256,
+      "height": 256
+    },
+    "icon_axe": {
+      "name": "icon_axe",
+      "file": "ui/icon_axe.png",
+      "width": 256,
+      "height": 256
+    },
+    "icon_spear": {
+      "name": "icon_spear",
+      "file": "ui/icon_spear.png",
+      "width": 256,
+      "height": 256
+    },
+    "title_art": {
+      "name": "title_art",
+      "file": "ui/title_art.jpg",
+      "width": 2560,
+      "height": 1441
+    },
+    "panel_parchment": {
+      "name": "panel_parchment",
+      "file": "ui/panel_parchment.png",
+      "width": 740,
+      "height": 1024
+    },
+    "medallion": {
+      "name": "medallion",
+      "file": "ui/medallion.png",
+      "width": 509,
+      "height": 512
+    },
+    "banner_label": {
+      "name": "banner_label",
+      "file": "ui/banner_label.png",
+      "width": 768,
+      "height": 110,
+      "slice": {
+        "top": 16,
+        "right": 64,
+        "bottom": 16,
+        "left": 64
+      },
+      "note": "pointed tips: stretch width only, scale height uniformly"
+    },
+    "bar_frame": {
+      "name": "bar_frame",
+      "file": "ui/bar_frame.png",
+      "width": 1024,
+      "height": 81,
+      "slice": {
+        "top": 20,
+        "right": 100,
+        "bottom": 20,
+        "left": 100
+      },
+      "note": "dark glass channel inside: about y 19..61 of 81, x from 96 to width-96; scale height uniformly"
+    },
+    "button": {
+      "name": "button",
+      "file": "ui/button.png",
+      "width": 768,
+      "height": 192,
+      "slice": {
+        "top": 64,
+        "right": 64,
+        "bottom": 64,
+        "left": 64
+      }
+    },
+    "ring_strike": {
+      "name": "ring_strike",
+      "file": "ui/ring_strike.png",
+      "width": 512,
+      "height": 512
+    },
+    "seal_wax": {
+      "name": "seal_wax",
+      "file": "ui/seal_wax.png",
+      "width": 512,
+      "height": 511
+    },
+    "stamp_grade": {
+      "name": "stamp_grade",
+      "file": "ui/stamp_grade.png",
+      "width": 503,
+      "height": 512
+    },
+    "divider": {
+      "name": "divider",
+      "file": "ui/divider.png",
+      "width": 1024,
+      "height": 71
+    },
+    "icon_frost": {
+      "name": "icon_frost",
+      "file": "ui/icon_frost.png",
+      "width": 256,
+      "height": 256
+    },
+    "icon_fire": {
+      "name": "icon_fire",
+      "file": "ui/icon_fire.png",
+      "width": 256,
+      "height": 256
+    },
+    "icon_lightning": {
+      "name": "icon_lightning",
+      "file": "ui/icon_lightning.png",
+      "width": 256,
+      "height": 256
+    },
+    "icon_star": {
+      "name": "icon_star",
+      "file": "ui/icon_star.png",
+      "width": 256,
+      "height": 256
+    },
+    "icon_sharpness": {
+      "name": "icon_sharpness",
+      "file": "ui/icon_sharpness.png",
+      "width": 256,
+      "height": 256
+    },
+    "icon_balance": {
+      "name": "icon_balance",
+      "file": "ui/icon_balance.png",
+      "width": 256,
+      "height": 256
+    },
+    "icon_toughness": {
+      "name": "icon_toughness",
+      "file": "ui/icon_toughness.png",
+      "width": 256,
+      "height": 256
+    },
+    "icon_power": {
+      "name": "icon_power",
+      "file": "ui/icon_power.png",
+      "width": 256,
+      "height": 256
+    },
+    "icon_coin": {
+      "name": "icon_coin",
+      "file": "ui/icon_coin.png",
+      "width": 256,
+      "height": 256
+    },
+    "icon_moon": {
+      "name": "icon_moon",
+      "file": "ui/icon_moon.png",
+      "width": 256,
+      "height": 256
+    },
+    "icon_hammer": {
+      "name": "icon_hammer",
+      "file": "ui/icon_hammer.png",
+      "width": 256,
+      "height": 256
+    },
+    "icon_book": {
+      "name": "icon_book",
+      "file": "ui/icon_book.png",
+      "width": 256,
+      "height": 256
+    },
+    "icon_spark": {
+      "name": "icon_spark",
+      "file": "ui/icon_spark.png",
+      "width": 256,
+      "height": 256
+    },
+    "icon_bellows": {
+      "name": "icon_bellows",
+      "file": "ui/icon_bellows.png",
+      "width": 256,
+      "height": 256
+    },
+    "icon_chisel": {
+      "name": "icon_chisel",
+      "file": "ui/icon_chisel.png",
+      "width": 256,
+      "height": 256
+    },
+    "icon_oil": {
+      "name": "icon_oil",
+      "file": "ui/icon_oil.png",
+      "width": 256,
+      "height": 256
+    },
+    "icon_apprentice": {
+      "name": "icon_apprentice",
+      "file": "ui/icon_apprentice.png",
+      "width": 256,
+      "height": 256
+    },
+    "icon_hilt": {
+      "name": "icon_hilt",
+      "file": "ui/icon_hilt.png",
+      "width": 256,
+      "height": 256
+    },
+    "icon_banner": {
+      "name": "icon_banner",
+      "file": "ui/icon_banner.png",
+      "width": 256,
+      "height": 256
+    },
+    "icon_anvil": {
+      "name": "icon_anvil",
+      "file": "ui/icon_anvil.png",
+      "width": 256,
+      "height": 256
+    },
+    "icon_whetstone": {
+      "name": "icon_whetstone",
+      "file": "ui/icon_whetstone.png",
+      "width": 256,
+      "height": 256
+    }
+  }
+}

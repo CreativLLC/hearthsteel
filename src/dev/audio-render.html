@@ -1,0 +1,49 @@
+<!doctype html>
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<title>Hearthsteel audio render (dev, used by tools/audio-check.mjs)</title>
+<script type="module">
+import { renderOffline, renderSfxScene } from '/src/audio/offline.js';
+import { loudness, spectrum, onsets } from '/src/audio/analysis.js';
+import { INST } from '/src/audio/instruments.js';
+const b64 = (u8) => { let s = ''; for (let i = 0; i < u8.length; i += 0x8000) s += String.fromCharCode.apply(null, u8.subarray(i, i + 0x8000)); return btoa(s); };
+window.__render = async (job) => {
+  const t0 = performance.now();
+  const r = await renderOffline(job);
+  const out = { what: job.what, renderMs: Math.round(performance.now() - t0) };
+  const L = loudness(r.mix, r.sr);
+  Object.assign(out, { peakDb: L.peakDb, lufs: L.integrated, lra: L.lra, stMin: L.stMin, stMax: L.stMax });
+  if (job.stems) { out.stems = {}; for (const [k, x] of Object.entries(r.stems)) { const s = spectrum(x, r.sr); if (s && s.rmsDb > -75) out.stems[k] = s; } }
+  if (job.lock) {
+    // beat lock: every clock-locked note on a whole beat, measured on its own dry stem
+    const ev = r.log.filter((e) => e.lock && Math.abs(e.beat - Math.round(e.beat)) < 1e-9 && e.t < job.seconds - 0.5);
+    const errs = [], by = {};
+    for (const e of ev) {
+      const stem = INST[e.i].stem; if (!r.stems[stem]) continue;
+      const busy = r.log.some((o) => o !== e && INST[o.i].stem === stem && o.t < e.t + 0.002 && o.end > e.t - 0.005);
+      if (busy) continue;
+      const expected = r.clock.origin + Math.round(e.beat) * r.clock.spb;
+      const [d] = onsets(r.stems[stem], r.sr, [expected]);
+      if (d != null) { errs.push(Math.abs(d) * 1000); (by[e.i] = by[e.i] || []).push(d * 1000); }
+    }
+    out.lock = { n: errs.length, meanMs: errs.reduce((a, b) => a + b, 0) / Math.max(1, errs.length), maxMs: Math.max(0, ...errs), by: Object.fromEntries(Object.entries(by).map(([k, v]) => [k, `${v.length}x ${Math.min(...v).toFixed(2)}..${Math.max(...v).toFixed(2)}`])) };
+  }
+  if (job.wav) {
+    const n = r.mix[0].length, i16 = new Int16Array(n * 2);
+    for (let i = 0; i < n; i++) for (let c = 0; c < 2; c++) i16[i * 2 + c] = Math.max(-32768, Math.min(32767, Math.round(r.mix[c][i] * 32767)));
+    out.wav = b64(new Uint8Array(i16.buffer)); out.sr = r.sr;
+  }
+  return out;
+};
+// sfx busy scene: loudness of the mix, hammer beat lock on the dry hammer tap, WAV
+window.__renderSfx = async (job) => {
+  const r = await renderSfxScene(job), sr = r.sr, x = r.tap;
+  const L = loudness(r.mix, sr), lock = r.hammers.map((h) => {
+    const a = Math.floor((h.at - 0.01) * sr), b = Math.floor((h.at + 0.03) * sr); let pk = 0; for (let n = a; n < b; n++) pk = Math.max(pk, Math.abs(x[n]));
+    for (let n = a; n < b; n++) if (Math.abs(x[n]) >= 0.3 * pk) return (n / sr - h.at) * 1000; return null; });
+  const n = r.mix[0].length, i16 = new Int16Array(n * 2);
+  for (let i = 0; i < n; i++) for (let c = 0; c < 2; c++) i16[i * 2 + c] = Math.max(-32768, Math.min(32767, Math.round(r.mix[c][i] * 32767)));
+  return { peakDb: L.peakDb, lufs: L.integrated, stMax: L.stMax, stMin: L.stMin, lock, late: r.late, wav: job.wav ? b64(new Uint8Array(i16.buffer)) : null, sr };
+};
+window.__ready = true;
+</script>
